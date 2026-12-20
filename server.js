@@ -1,4 +1,4 @@
-cd /home/ubuntu/spotalert-backend && cat > server.js << 'EOF'
+
 // server.js — SpotAlert FULL backend (SQLite + AWS + Auth + Zones + Cost + S3 Snapshot Storage + Alerts Dashboard + Pin/Retention)
 // ✅ S3 ONLY for images (alerts + known faces)
 // ✅ Alerts API: list, image, delete, pin/unpin, retention (100 max, deletes oldest UNPINNED only)
